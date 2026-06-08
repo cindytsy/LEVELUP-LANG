@@ -91,7 +91,7 @@ JWT_SECRET=your_jwt_secret_key
 Inside the `client` folder, create a `.env` file and add:
 
 ```env
-VITE_API_URL=http://localhost:5000/api
+VITE_API_URL=https://levelup-lang-api.onrender.com/api
 ```
 
 Important: Do not upload your real `.env` file to GitHub because it may contain private information such as your MongoDB connection string and JWT secret.
@@ -107,13 +107,13 @@ npm run dev
 The back-end server should run on:
 
 ```text
-http://localhost:5000
+https://levelup-lang-api.onrender.com
 ```
 
 You can test the API by opening:
 
 ```text
-http://localhost:5000/api
+https://levelup-lang-api.onrender.com/api
 ```
 
 Expected response:
@@ -248,7 +248,7 @@ The back-end server provides API routes for handling user accounts, authenticati
 Example API base URL:
 
 ```text
-http://localhost:5000/api
+https://levelup-lang-api.onrender.com/api
 ```
 
 Example API response:
