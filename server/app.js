@@ -14,7 +14,7 @@ import { notFound, errorHandler } from './middleware/errorMiddleware.js';
 
 const app = express();
 
-const allowedOrigin = process.env.CLIENT_URL || 'http://localhost:5173';
+const allowedOrigin = process.env.CLIENT_URL || 'https://levelup-lang.onrender.com';
 
 app.use(helmet());
 app.use(cors({ origin: allowedOrigin, credentials: true }));
